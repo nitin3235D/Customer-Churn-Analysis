@@ -14,3 +14,6 @@ This project analyzes customer churn data using Python and Power BI.
 
 ## 📊 Dashboard
 Dashboard created using Power BI to visualize trends
+## 📸 Dashboard Preview
+
+![Dashboard](dashboard.png)
